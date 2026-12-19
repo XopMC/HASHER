@@ -1,0 +1,5 @@
+mode,binary,median_seconds,min_seconds,lines_per_second
+file,C,0.072738,0.063603,3519463
+file,Rust,0.063108,0.037577,4056565
+pipe,C,0.042446,0.042305,6031204
+pipe,Rust,0.039269,0.039264,6519158

@@ -1,0 +1,10 @@
+# Cargo build output
+/target/
+
+# Generated end-to-end benchmark artifacts (recreated by benchmarks/run_e2e.py)
+/benchmarks/e2e_input.txt
+/benchmarks/e2e_c.out
+/benchmarks/e2e_r.out
+
+# OS noise
+.DS_Store

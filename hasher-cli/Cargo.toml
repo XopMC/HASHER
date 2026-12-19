@@ -1,0 +1,19 @@
+[package]
+name = "hasher-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "HASHER command-line multi-hasher (1:1 Rust port of src/cli/main.cpp)"
+
+[[bin]]
+name = "HASHER"
+path = "src/main.rs"
+
+[[bin]]
+name = "hasher_bench"
+path = "src/bin/bench_hash.rs"
+
+[dependencies]
+hasher-core = { path = "../hasher-core" }
+# main.cpp: `std::signal(SIGPIPE, SIG_IGN)` and the Linux pipe-size branch need libc.
+libc = "1.0.0-alpha.5"
